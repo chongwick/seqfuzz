@@ -109,3 +109,12 @@ H-loop demonstrates end-to-end seed -> translate -> mutate -> lift -> build -> r
 (a) a deliberately planted divergence (injected wrong engine) is detected, AND
 (b) >= N agreeing mutants (native == qemu) produce zero divergences.
 Sensitivity and specificity.
+
+## 14. Realization clarifications (v1.2, canonical — from N1)
+- Node kinds: THREE. `NodeKind = DATA | CONTROL | STRUCT`. MEMREGION is kind=STRUCT (`StructOp.MEMREGION`). `AnyOp = DataOp | StructOp | ControlOp`.
+- Storage is an embedded object tree, not a flat table. Sequence items are `Node | Subsequence`; `Subsequence{head:Node, body:[Item]}`; `Program{main:[Item], memregions:[Node], funcs:[Subsequence], budget, entry_meta}`. Cross-references stay as ints: `data_deps:[vid]`, `struct_deps:[nid]`, resolved by indexing the tree. `defines:[Value]` holds Value objects; use `out(node)`/`outs(node)` for vids when wiring. A bare Node in a sequence is the DataNodeRef; bodyless control ops CALL/RETURN appear as bare Nodes.
+- FUNC: params are `FUNC.defines` (INT64 Values, count == attrs['params']); attrs carries integer `params`, `returns`. FUNC bodies are isolated: their visible_scope is seeded with ONLY the param vids, never outer scope.
+- CALL/RETURN signature invariant (validate enforces): a CALL's data_deps count/types match its target FUNC's params; a CALL's defines count matches the FUNC's returns; a RETURN's operands match the enclosing FUNC's returns.
+- Provenance is stored in `Node.prov`, not attrs.
+- §6.5 remat precondition is redundant at IR level under monotone dominance scoping and is retained only for diagnostic precision. Its REAL enforcement is at LIFT time: under §8 no-spill + liveness cap, L1 must keep an IF's flag-producer operands available in registers at the branch so the condition can be rematerialized. L1 owns this guarantee.
+- Public API: dependent modules `from nodes import ...` — model types/enums, `OPTABLE` + helpers, `serialize`/`deserialize`(`_json`), `validate`/`visible_scope`, `Builder`/`builder`/`out`/`outs`.

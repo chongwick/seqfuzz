@@ -1,0 +1,75 @@
+SeqIR-ARM64 pinned container (module D1, CONTRACT.md section 12)
+
+Everything (development, fuzz loop, CI) runs inside this one linux/arm64 image.
+
+Requirements
+  Docker with an arm64 engine (Docker Desktop on Apple Silicon runs it natively).
+
+Build
+  docker/build.sh
+
+Smoke test
+  docker/run.sh docker/smoke/smoke.sh
+
+  Expected output:
+    native exit=42 qemu(cortex-a72) exit=42 expected=42
+    smoke: PASS
+
+Run anything
+  docker/run.sh                      interactive shell
+  docker/run.sh python3 -m pytest    any command, repo mounted at /work
+
+  The image tag is seqir-arm64:1.1; override with SEQIR_IMAGE for both scripts.
+
+Pinned versions
+  base              debian:trixie-slim (13.8)
+                    sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
+  apt snapshot      snapshot.debian.org 20261218T000000Z
+  qemu-user         1:10.0.13+ds-0+deb13u1
+  qemu-user-static  1:10.0.13+ds-0+deb13u1
+  binutils          2.44-3
+  gcc               4:14.2.0-1
+  libc6-dev         2.41-12+deb13u6
+  python3           3.13.5-1
+  python3-pip       25.1.1+dfsg-1
+  python3-pytest    8.3.5-2
+  python3-capstone  5.0.7-1~deb13u1
+  util-linux        2.41.5-0+deb13u1
+  QEMU_CPU          cortex-a72
+
+  Direct dependencies are pinned by version; transitive ones are fixed by the
+  snapshot date. To upgrade, change the digest, SNAPSHOT and versions together,
+  and bump the image tag.
+
+  Python dependencies come from Debian packages, not pip, so that the snapshot
+  fixes them. pip is installed but the system interpreter is externally managed.
+
+  In trixie, qemu-user-static is a transitional package. The static emulator is
+  shipped by qemu-user as /usr/bin/qemu-aarch64 (no -static suffix).
+
+Native versus qemu model
+  Native baseline: the static aarch64 ELF is executed directly by the arm64
+  kernel. DUT: the same file is executed as qemu-aarch64 -cpu "$QEMU_CPU" ELF.
+  Both happen in the same container, and the oracle treats native as primary.
+
+  qemu reads QEMU_CPU from its own environment. The runner contract
+  (section 10) requires an empty environment, which would silently drop it, so
+  the runner must pass -cpu explicitly, as smoke.sh does.
+
+  QEMU_CPU only constrains the emulator. Native execution uses the host CPU, so
+  generated code must stay within the base integer ISA both implement.
+
+Determinism and isolation settings in run.sh
+  --security-opt seccomp=unconfined
+      Docker's default seccomp profile rejects the personality() call that
+      setarch -R needs to disable ASLR. This removes Docker's syscall filter for
+      the whole container. The per-target allowlist in section 10 is the
+      runner's job and is not provided by this image.
+  --network none, --cap-drop ALL, no-new-privileges, non-root user, no core dumps
+      Limit what generated binaries can reach. The repo is mounted read-write at
+      /work, so this is not a sandbox for untrusted code.
+
+  Because of --network none, nothing can be installed at run time. Add
+  dependencies to the Dockerfile and rebuild.
+
+  PYTHONHASHSEED=0, LC_ALL=C and TZ=UTC are set in the image.

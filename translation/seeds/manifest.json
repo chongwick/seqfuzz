@@ -1,0 +1,212 @@
+{
+  "01_alu_logic.s": {
+    "features": [
+      "CONST",
+      "ADD",
+      "SUB",
+      "AND",
+      "ORR",
+      "EOR"
+    ],
+    "expected_exit": 248
+  },
+  "02_mul_wide_const.s": {
+    "features": [
+      "CONST",
+      "MUL",
+      "ADD",
+      "EOR",
+      "LSR"
+    ],
+    "expected_exit": 199
+  },
+  "03_shifts.s": {
+    "features": [
+      "CONST",
+      "LSL",
+      "LSR",
+      "ORR",
+      "EOR",
+      "ADD"
+    ],
+    "expected_exit": 255
+  },
+  "04_unary.s": {
+    "features": [
+      "CONST",
+      "MOV",
+      "NEG",
+      "MVN",
+      "ADD",
+      "SUB"
+    ],
+    "expected_exit": 231
+  },
+  "05_branch_eq_ne.s": {
+    "features": [
+      "CONST",
+      "CMP",
+      "B.EQ",
+      "B.NE",
+      "IF",
+      "ELSE",
+      "STORE",
+      "LOAD",
+      "AND",
+      "ADD",
+      "MEMREGION"
+    ],
+    "expected_exit": 39
+  },
+  "06_branch_signed.s": {
+    "features": [
+      "CONST",
+      "NEG",
+      "CMP",
+      "B.LT",
+      "B.GT",
+      "B.GE",
+      "B.LE",
+      "IF",
+      "LOAD",
+      "STORE",
+      "ORR",
+      "AND",
+      "MEMREGION"
+    ],
+    "expected_exit": 15
+  },
+  "07_subs_branch.s": {
+    "features": [
+      "CONST",
+      "SUBS",
+      "B.EQ",
+      "B.GT",
+      "B.LT",
+      "IF",
+      "LOAD",
+      "STORE",
+      "ORR",
+      "ADD",
+      "AND",
+      "MEMREGION"
+    ],
+    "expected_exit": 49
+  },
+  "08_adds_branch.s": {
+    "features": [
+      "CONST",
+      "NEG",
+      "ADDS",
+      "B.EQ",
+      "B.NE",
+      "B.LT",
+      "B.GE",
+      "IF",
+      "LOAD",
+      "STORE",
+      "ORR",
+      "ADD",
+      "AND",
+      "MEMREGION"
+    ],
+    "expected_exit": 242
+  },
+  "09_counted_loop.s": {
+    "features": [
+      "CONST",
+      "COUNTED_LOOP",
+      "CMP",
+      "B.GE",
+      "LOAD",
+      "STORE",
+      "ADD",
+      "AND",
+      "MEMREGION"
+    ],
+    "expected_exit": 78
+  },
+  "10_mem_wrap.s": {
+    "features": [
+      "CONST",
+      "LOAD",
+      "STORE",
+      "MEMREGION",
+      "AND",
+      "ADD",
+      "SUB",
+      "EOR"
+    ],
+    "expected_exit": 222
+  },
+  "11_loop_fill_reduce.s": {
+    "features": [
+      "CONST",
+      "COUNTED_LOOP",
+      "CMP",
+      "B.GE",
+      "LOAD",
+      "STORE",
+      "MEMREGION",
+      "MUL",
+      "ADD",
+      "EOR",
+      "AND"
+    ],
+    "expected_exit": 32
+  },
+  "12_call_leaf.s": {
+    "features": [
+      "CONST",
+      "FUNC",
+      "CALL",
+      "RETURN",
+      "ADD",
+      "MUL",
+      "EOR",
+      "MOV",
+      "AND"
+    ],
+    "expected_exit": 136
+  },
+  "13_call_eight_params_callee_saved.s": {
+    "features": [
+      "CONST",
+      "FUNC",
+      "CALL",
+      "RETURN",
+      "ADD",
+      "SUB",
+      "MUL",
+      "EOR",
+      "ORR",
+      "LSL",
+      "MOV",
+      "AND"
+    ],
+    "expected_exit": 68
+  },
+  "14_call_dag_loop_if.s": {
+    "features": [
+      "CONST",
+      "FUNC",
+      "CALL",
+      "RETURN",
+      "COUNTED_LOOP",
+      "IF",
+      "ELSE",
+      "CMP",
+      "B.GE",
+      "B.GT",
+      "LOAD",
+      "STORE",
+      "MEMREGION",
+      "ADD",
+      "SUB",
+      "AND",
+      "LSL",
+      "MOV"
+    ],
+    "expected_exit": 70
+  }
+}

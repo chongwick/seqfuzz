@@ -37,6 +37,7 @@ class Reason:
     BAD_ATTRS = "BAD_ATTRS"
     BAD_TRIPS = "BAD_TRIPS"
     BAD_STRUCT_DEP = "BAD_STRUCT_DEP"
+    CALL_SIGNATURE = "CALL_SIGNATURE"
     UNRESOLVED_DATA_DEP = "UNRESOLVED_DATA_DEP"
     TYPE_MISMATCH = "TYPE_MISMATCH"
     DATA_CYCLE = "DATA_CYCLE"
@@ -258,6 +259,36 @@ def _check_placement(program: Program) -> Result:
     return _ok()
 
 
+def _check_call_signature(program: Program, nodes, node_index) -> Result:
+    for n in nodes:
+        if n.op is ControlOp.CALL:
+            tgt = _call_target(n, node_index)
+            if tgt is None:
+                continue
+            fn = node_index[tgt]
+            params = fn.attrs.get("params", 0)
+            returns = fn.attrs.get("returns", 0)
+            if len(n.data_deps) != params:
+                return _fail(
+                    Reason.CALL_SIGNATURE,
+                    "CALL " + str(n.nid) + " passes " + str(len(n.data_deps)) + " args, FUNC expects " + str(params),
+                )
+            if len(n.defines) != returns:
+                return _fail(
+                    Reason.CALL_SIGNATURE,
+                    "CALL " + str(n.nid) + " defines " + str(len(n.defines)) + " returns, FUNC yields " + str(returns),
+                )
+    for f in program.funcs:
+        returns = f.head.attrs.get("returns", 0)
+        for n in _walk_items(f.body):
+            if n.op is ControlOp.RETURN and len(n.data_deps) != returns:
+                return _fail(
+                    Reason.CALL_SIGNATURE,
+                    "RETURN " + str(n.nid) + " yields " + str(len(n.data_deps)) + ", FUNC expects " + str(returns),
+                )
+    return _ok()
+
+
 def _check_resolvable(nodes, value_index) -> Result:
     for n in nodes:
         for vid in n.data_deps:
@@ -464,6 +495,10 @@ def validate(program: Program) -> Result:
             return r
 
     r = _check_placement(program)
+    if not r.ok:
+        return r
+
+    r = _check_call_signature(program, nodes, node_index)
     if not r.ok:
         return r
 

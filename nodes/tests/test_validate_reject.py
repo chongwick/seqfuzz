@@ -99,5 +99,39 @@ def test_if_producer_operands_out_of_scope():
     assert r.reason == Reason.REMAT_PRECONDITION
 
 
+def test_call_too_many_args():
+    b = Builder()
+    a = b.const(1)
+    c = b.const(2)
+    f = b.func(2, 1, lambda params: [b.ret([params[0]])])
+    call = b.call(f, [out(a), out(c)])
+    call.data_deps.append(out(a))
+    p = b.program(main=[a, c, call], funcs=[f])
+    r = validate(p)
+    assert not r.ok
+    assert r.reason == Reason.CALL_SIGNATURE
+
+
+def test_call_defines_count_mismatch():
+    b = Builder()
+    a = b.const(1)
+    c = b.const(2)
+    f = b.func(2, 1, lambda params: [b.ret([params[0]])])
+    call = b.call(f, [out(a), out(c)], n_returns=0)
+    p = b.program(main=[a, c, call], funcs=[f])
+    r = validate(p)
+    assert not r.ok
+    assert r.reason == Reason.CALL_SIGNATURE
+
+
+def test_return_count_mismatch():
+    b = Builder()
+    f = b.func(1, 1, lambda params: [b.ret([])])
+    p = b.program(main=[], funcs=[f])
+    r = validate(p)
+    assert not r.ok
+    assert r.reason == Reason.CALL_SIGNATURE
+
+
 def test_baseline_valid_sanity():
     assert validate(full_program()).ok

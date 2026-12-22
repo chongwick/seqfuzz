@@ -88,6 +88,23 @@ def test_coverage_every_stage1_op():
     assert not missing, "uncovered ops: " + str(missing)
 
 
+def test_matched_call_return_signature():
+    b = Builder()
+    a = b.const(5)
+    c = b.const(6)
+
+    def fbody(params):
+        s = b.add(params[0], params[1])
+        return [s, b.ret([out(s)])]
+
+    f = b.func(2, 1, fbody)
+    call = b.call(f, [out(a), out(c)])
+    use = b.add(out(call), out(a))
+    p = b.program(main=[a, c, call, use], funcs=[f])
+    r = validate(p)
+    assert r.ok, r.reason + ": " + r.detail
+
+
 def test_result_is_truthy():
     r = validate(_just_arith())
     assert r

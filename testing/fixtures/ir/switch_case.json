@@ -1,0 +1,225 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "str",
+    "value": "b"
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {},
+   "kind": "Switch",
+   "nid": 2,
+   "operands": [
+    0
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "a"
+   },
+   "kind": "Literal",
+   "nid": 3,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {},
+   "kind": "Case",
+   "nid": 4,
+   "operands": [
+    1
+   ],
+   "origin": "js",
+   "structural": [
+    2
+   ],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "a"
+   },
+   "kind": "Literal",
+   "nid": 5,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 6,
+   "operands": [
+    2
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "b"
+   },
+   "kind": "Literal",
+   "nid": 7,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {},
+   "kind": "Case",
+   "nid": 8,
+   "operands": [
+    3
+   ],
+   "origin": "js",
+   "structural": [
+    2
+   ],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "b"
+   },
+   "kind": "Literal",
+   "nid": 9,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 10,
+   "operands": [
+    4
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {
+    "level": 1
+   },
+   "kind": "Break",
+   "nid": 11,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 11
+  },
+  {
+   "attrs": {},
+   "kind": "Default",
+   "nid": 12,
+   "operands": [],
+   "origin": "js",
+   "structural": [
+    2
+   ],
+   "var": 12
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "none"
+   },
+   "kind": "Literal",
+   "nid": 13,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 13
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 14,
+   "operands": [
+    5
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 14
+  }
+ ],
+ "origin": "js",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   1,
+   {
+    "head": 2,
+    "isolated": false,
+    "items": [
+     {
+      "head": 4,
+      "isolated": false,
+      "items": [
+       6
+      ],
+      "role": "body"
+     },
+     {
+      "head": 8,
+      "isolated": false,
+      "items": [
+       10,
+       11
+      ],
+      "role": "body"
+     },
+     {
+      "head": 12,
+      "isolated": false,
+      "items": [
+       14
+      ],
+      "role": "body"
+     }
+    ],
+    "role": "body"
+   }
+  ],
+  "role": null
+ },
+ "slots": [
+  1,
+  3,
+  5,
+  7,
+  9,
+  13
+ ],
+ "version": 1
+}

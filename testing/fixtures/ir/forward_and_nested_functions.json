@@ -1,0 +1,340 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "async": false,
+    "by_ref": false,
+    "generator": false,
+    "name": "late"
+   },
+   "kind": "Func",
+   "nid": 1,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "NULL"
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 3,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": false,
+    "name": "late"
+   },
+   "kind": "Call",
+   "nid": 4,
+   "operands": [
+    0
+   ],
+   "origin": "js",
+   "structural": [
+    1
+   ],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 5,
+   "operands": [
+    1
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 10
+   },
+   "kind": "Literal",
+   "nid": 6,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "by_ref": false,
+    "name": null,
+    "role": "positional",
+    "type": null
+   },
+   "kind": "Param",
+   "nid": 7,
+   "operands": [],
+   "origin": "js",
+   "structural": [
+    1
+   ],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "by_ref": false,
+    "name": null,
+    "role": "rest",
+    "type": null
+   },
+   "kind": "Param",
+   "nid": 8,
+   "operands": [],
+   "origin": "js",
+   "structural": [
+    1
+   ],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "async": false,
+    "by_ref": false,
+    "generator": false,
+    "name": "inner"
+   },
+   "kind": "Func",
+   "nid": 9,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {
+    "op": "add"
+   },
+   "kind": "BinaryOp",
+   "nid": 10,
+   "operands": [
+    2,
+    3
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {},
+   "kind": "Return",
+   "nid": 11,
+   "operands": [
+    4
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 11
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": false,
+    "name": "inner"
+   },
+   "kind": "Call",
+   "nid": 12,
+   "operands": [],
+   "origin": "js",
+   "structural": [
+    9
+   ],
+   "var": 12
+  },
+  {
+   "attrs": {},
+   "kind": "Return",
+   "nid": 13,
+   "operands": [
+    5
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 13
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 14,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 14
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 15,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 15
+  },
+  {
+   "attrs": {},
+   "kind": "ArrayLit",
+   "nid": 16,
+   "operands": [
+    6,
+    7
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 16
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "name": "map",
+    "safe": false
+   },
+   "kind": "MethodCall",
+   "nid": 17,
+   "operands": [
+    8,
+    9
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 17
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 18,
+   "operands": [
+    10
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 18
+  },
+  {
+   "attrs": {},
+   "kind": "Spread",
+   "nid": 19,
+   "operands": [
+    11
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 19
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": false,
+    "name": "late"
+   },
+   "kind": "Call",
+   "nid": 20,
+   "operands": [
+    12
+   ],
+   "origin": "js",
+   "structural": [
+    1
+   ],
+   "var": 20
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 21,
+   "operands": [
+    13
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 21
+  }
+ ],
+ "origin": "js",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   2,
+   5,
+   6,
+   {
+    "head": 1,
+    "isolated": false,
+    "items": [
+     7,
+     8,
+     {
+      "head": 9,
+      "isolated": false,
+      "items": [
+       11
+      ],
+      "role": "body"
+     },
+     13
+    ],
+    "role": "body"
+   },
+   18,
+   21
+  ],
+  "role": null
+ },
+ "slots": [
+  3,
+  4,
+  7,
+  6,
+  10,
+  12,
+  14,
+  15,
+  16,
+  1,
+  17,
+  16,
+  19,
+  20
+ ],
+ "version": 1
+}

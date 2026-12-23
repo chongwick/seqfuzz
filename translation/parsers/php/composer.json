@@ -1,0 +1,9 @@
+{
+    "name": "seqfuzz/php-parser-helper",
+    "description": "Dumps the PHP-Parser syntax tree as JSON",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "nikic/php-parser": "^5"
+    }
+}

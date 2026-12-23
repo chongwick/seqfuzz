@@ -1,0 +1,201 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "async": false,
+    "by_ref": false,
+    "generator": true,
+    "name": "gen"
+   },
+   "kind": "Func",
+   "nid": 1,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "delegate": false
+   },
+   "kind": "GenYield",
+   "nid": 3,
+   "operands": [
+    0
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "key"
+   },
+   "kind": "Literal",
+   "nid": 4,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "delegate": false
+   },
+   "kind": "GenYield",
+   "nid": 5,
+   "operands": [
+    1,
+    2
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 6,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {},
+   "kind": "ArrayLit",
+   "nid": 7,
+   "operands": [
+    3
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "delegate": true
+   },
+   "kind": "GenYield",
+   "nid": 8,
+   "operands": [
+    4
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": false,
+    "name": "gen"
+   },
+   "kind": "Call",
+   "nid": 9,
+   "operands": [],
+   "origin": "php",
+   "structural": [
+    1
+   ],
+   "var": 9
+  },
+  {
+   "attrs": {
+    "by_ref": false
+   },
+   "kind": "ForEach",
+   "nid": 10,
+   "operands": [
+    5
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {
+    "by_ref": false,
+    "name": null,
+    "role": "value",
+    "type": null
+   },
+   "kind": "Param",
+   "nid": 11,
+   "operands": [],
+   "origin": "php",
+   "structural": [
+    10
+   ],
+   "var": 11
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 12,
+   "operands": [
+    6
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 12
+  }
+ ],
+ "origin": "php",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   {
+    "head": 1,
+    "isolated": true,
+    "items": [
+     3,
+     5,
+     8
+    ],
+    "role": "body"
+   },
+   {
+    "head": 10,
+    "isolated": false,
+    "items": [
+     11,
+     12
+    ],
+    "role": "body"
+   }
+  ],
+  "role": null
+ },
+ "slots": [
+  2,
+  3,
+  4,
+  6,
+  7,
+  9,
+  11
+ ],
+ "version": 1
+}

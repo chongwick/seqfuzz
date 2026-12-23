@@ -1,0 +1,204 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 3
+   },
+   "kind": "Literal",
+   "nid": 3,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {},
+   "kind": "ArrayLit",
+   "nid": 4,
+   "operands": [
+    0,
+    1,
+    2
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "NULL"
+   },
+   "kind": "Literal",
+   "nid": 5,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {},
+   "kind": "While",
+   "nid": 6,
+   "operands": [
+    8
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "name": "shift",
+    "safe": false
+   },
+   "kind": "MethodCall",
+   "nid": 7,
+   "operands": [
+    3
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "op": null
+   },
+   "kind": "Assign",
+   "nid": 8,
+   "operands": [
+    4
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {},
+   "kind": "If",
+   "nid": 9,
+   "operands": [
+    5
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 3
+   },
+   "kind": "Literal",
+   "nid": 10,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {
+    "op": "lt"
+   },
+   "kind": "BinaryOp",
+   "nid": 11,
+   "operands": [
+    6,
+    7
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 12,
+   "operands": [
+    9
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 12
+  }
+ ],
+ "origin": "ruby",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   4,
+   5,
+   {
+    "head": 6,
+    "isolated": false,
+    "items": [
+     {
+      "head": 6,
+      "isolated": false,
+      "items": [
+       7,
+       8,
+       {
+        "head": 9,
+        "isolated": false,
+        "items": [
+         11
+        ],
+        "role": "body"
+       }
+      ],
+      "role": "cond"
+     },
+     12
+    ],
+    "role": "body"
+   }
+  ],
+  "role": null
+ },
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  7,
+  8,
+  7,
+  10,
+  11,
+  7
+ ],
+ "version": 1
+}

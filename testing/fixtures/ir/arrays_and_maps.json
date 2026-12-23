@@ -1,0 +1,436 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "int",
+    "value": 3
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 3,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {},
+   "kind": "ArrayLit",
+   "nid": 4,
+   "operands": [
+    0,
+    1,
+    2
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "a"
+   },
+   "kind": "Literal",
+   "nid": 5,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 6,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "b"
+   },
+   "kind": "Literal",
+   "nid": 7,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 8,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {},
+   "kind": "MapLit",
+   "nid": 9,
+   "operands": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 9
+   },
+   "kind": "Literal",
+   "nid": 10,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 11,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 11
+  },
+  {
+   "attrs": {
+    "append": false,
+    "op": null
+   },
+   "kind": "IndexStore",
+   "nid": 12,
+   "operands": [
+    7,
+    8,
+    9
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 12
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 4
+   },
+   "kind": "Literal",
+   "nid": 13,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 13
+  },
+  {
+   "attrs": {
+    "append": true,
+    "op": null
+   },
+   "kind": "IndexStore",
+   "nid": 14,
+   "operands": [
+    10,
+    11
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 14
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 5
+   },
+   "kind": "Literal",
+   "nid": 15,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 15
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "a"
+   },
+   "kind": "Literal",
+   "nid": 16,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 16
+  },
+  {
+   "attrs": {
+    "append": false,
+    "op": "add"
+   },
+   "kind": "IndexStore",
+   "nid": 17,
+   "operands": [
+    12,
+    13,
+    14
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 17
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 7
+   },
+   "kind": "Literal",
+   "nid": 18,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 18
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "c"
+   },
+   "kind": "Literal",
+   "nid": 19,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 19
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "d"
+   },
+   "kind": "Literal",
+   "nid": 20,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 20
+  },
+  {
+   "attrs": {
+    "append": false,
+    "op": null
+   },
+   "kind": "IndexStore",
+   "nid": 21,
+   "operands": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 21
+  },
+  {
+   "attrs": {},
+   "kind": "Spread",
+   "nid": 22,
+   "operands": [
+    19
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 22
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 23,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 23
+  },
+  {
+   "attrs": {},
+   "kind": "ArrayLit",
+   "nid": 24,
+   "operands": [
+    20,
+    21
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 24
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "b"
+   },
+   "kind": "Literal",
+   "nid": 25,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 25
+  },
+  {
+   "attrs": {
+    "name": null
+   },
+   "kind": "Unset",
+   "nid": 26,
+   "operands": [
+    22,
+    23
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 26
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 27,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 27
+  },
+  {
+   "attrs": {},
+   "kind": "Index",
+   "nid": 28,
+   "operands": [
+    24,
+    25
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 28
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 29,
+   "operands": [
+    26
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 29
+  },
+  {
+   "attrs": {
+    "name": null
+   },
+   "kind": "Unset",
+   "nid": 30,
+   "operands": [
+    27
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 30
+  }
+ ],
+ "origin": "php",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   4,
+   9,
+   12,
+   14,
+   17,
+   21,
+   24,
+   26,
+   29,
+   30
+  ],
+  "role": null
+ },
+ "slots": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  7,
+  8,
+  4,
+  10,
+  11,
+  4,
+  13,
+  9,
+  15,
+  16,
+  9,
+  18,
+  19,
+  20,
+  4,
+  22,
+  23,
+  9,
+  25,
+  24,
+  27,
+  28,
+  4
+ ],
+ "version": 1
+}

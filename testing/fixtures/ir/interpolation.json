@@ -1,0 +1,77 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "str",
+    "value": "world"
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 3
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "parts": [
+     "hello ",
+     null,
+     " x",
+     null
+    ]
+   },
+   "kind": "StrInterp",
+   "nid": 3,
+   "operands": [
+    0,
+    1
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 4,
+   "operands": [
+    2
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 4
+  }
+ ],
+ "origin": "ruby",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   1,
+   4
+  ],
+  "role": null
+ },
+ "slots": [
+  1,
+  2,
+  3
+ ],
+ "version": 1
+}

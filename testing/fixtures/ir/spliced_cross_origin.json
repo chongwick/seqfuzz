@@ -1,0 +1,687 @@
+{
+ "library": [
+  {
+   "head": 35,
+   "isolated": false,
+   "items": [
+    36,
+    {
+     "head": 39,
+     "isolated": false,
+     "items": [
+      41
+     ],
+     "role": "body"
+    },
+    42
+   ],
+   "role": "body"
+  }
+ ],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {},
+   "kind": "While",
+   "nid": 3,
+   "operands": [
+    0
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 10
+   },
+   "kind": "Literal",
+   "nid": 4,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "op": "lt"
+   },
+   "kind": "BinaryOp",
+   "nid": 5,
+   "operands": [
+    1,
+    2
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "op": "add"
+   },
+   "kind": "Assign",
+   "nid": 6,
+   "operands": [
+    3,
+    4
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "op": null
+   },
+   "kind": "Assign",
+   "nid": 7,
+   "operands": [
+    5
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "op": "post_inc"
+   },
+   "kind": "UpdateOp",
+   "nid": 8,
+   "operands": [
+    6
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 9,
+   "operands": [
+    7,
+    8
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 10,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {},
+   "kind": "While",
+   "nid": 11,
+   "operands": [
+    9
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 11
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 6
+   },
+   "kind": "Literal",
+   "nid": 12,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 12
+  },
+  {
+   "attrs": {
+    "op": "lt"
+   },
+   "kind": "BinaryOp",
+   "nid": 13,
+   "operands": [
+    10,
+    11
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 13
+  },
+  {
+   "attrs": {
+    "op": "post_inc"
+   },
+   "kind": "UpdateOp",
+   "nid": 14,
+   "operands": [
+    12
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 14
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 15,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 15
+  },
+  {
+   "attrs": {},
+   "kind": "While",
+   "nid": 16,
+   "operands": [
+    13
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 16
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 4
+   },
+   "kind": "Literal",
+   "nid": 17,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 17
+  },
+  {
+   "attrs": {
+    "op": "lt"
+   },
+   "kind": "BinaryOp",
+   "nid": 18,
+   "operands": [
+    14,
+    15
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 18
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 19,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 19
+  },
+  {
+   "attrs": {
+    "op": "eq"
+   },
+   "kind": "BinaryOp",
+   "nid": 20,
+   "operands": [
+    16,
+    17
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 20
+  },
+  {
+   "attrs": {},
+   "kind": "If",
+   "nid": 21,
+   "operands": [
+    18
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 21
+  },
+  {
+   "attrs": {
+    "jump": "continue",
+    "level": 2
+   },
+   "kind": "LabeledJump",
+   "nid": 22,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 22
+  },
+  {
+   "attrs": {},
+   "kind": "Else",
+   "nid": 23,
+   "operands": [],
+   "origin": "js",
+   "structural": [
+    21
+   ],
+   "var": 23
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 3
+   },
+   "kind": "Literal",
+   "nid": 24,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 24
+  },
+  {
+   "attrs": {
+    "op": "gt"
+   },
+   "kind": "BinaryOp",
+   "nid": 25,
+   "operands": [
+    19,
+    20
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 25
+  },
+  {
+   "attrs": {},
+   "kind": "If",
+   "nid": 26,
+   "operands": [
+    21
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 26
+  },
+  {
+   "attrs": {
+    "jump": "break",
+    "level": 2
+   },
+   "kind": "LabeledJump",
+   "nid": 27,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 27
+  },
+  {
+   "attrs": {
+    "op": "post_inc"
+   },
+   "kind": "UpdateOp",
+   "nid": 28,
+   "operands": [
+    22
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 28
+  },
+  {
+   "attrs": {
+    "op": "post_inc"
+   },
+   "kind": "UpdateOp",
+   "nid": 29,
+   "operands": [
+    23
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 29
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 30,
+   "operands": [
+    24,
+    25
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 30
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 31,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 31
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 32,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 32
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 4
+   },
+   "kind": "Literal",
+   "nid": 33,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 33
+  },
+  {
+   "attrs": {
+    "exclusive": false
+   },
+   "kind": "Range",
+   "nid": 34,
+   "operands": [
+    26,
+    27
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 34
+  },
+  {
+   "attrs": {},
+   "kind": "Block",
+   "nid": 35,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 35
+  },
+  {
+   "attrs": {
+    "by_ref": false,
+    "name": null,
+    "role": "positional",
+    "type": null
+   },
+   "kind": "Param",
+   "nid": 36,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [
+    35
+   ],
+   "var": 36
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 37,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 37
+  },
+  {
+   "attrs": {
+    "op": "eq"
+   },
+   "kind": "BinaryOp",
+   "nid": 38,
+   "operands": [
+    28,
+    29
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 38
+  },
+  {
+   "attrs": {},
+   "kind": "If",
+   "nid": 39,
+   "operands": [
+    30
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 39
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 40,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 40
+  },
+  {
+   "attrs": {
+    "level": 1
+   },
+   "kind": "Continue",
+   "nid": 41,
+   "operands": [
+    31
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 41
+  },
+  {
+   "attrs": {
+    "op": "add"
+   },
+   "kind": "Assign",
+   "nid": 42,
+   "operands": [
+    32,
+    33
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 31
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": true,
+    "name": "each",
+    "safe": false
+   },
+   "kind": "MethodCall",
+   "nid": 43,
+   "operands": [
+    34,
+    35
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 43
+  }
+ ],
+ "origin": "js",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   1,
+   10,
+   {
+    "head": 11,
+    "isolated": false,
+    "items": [
+     {
+      "head": 11,
+      "isolated": false,
+      "items": [],
+      "role": "cond"
+     },
+     14,
+     15,
+     {
+      "head": 16,
+      "isolated": false,
+      "items": [
+       {
+        "head": 16,
+        "isolated": false,
+        "items": [],
+        "role": "cond"
+       },
+       {
+        "head": 21,
+        "isolated": false,
+        "items": [
+         22
+        ],
+        "role": "body"
+       },
+       {
+        "head": 23,
+        "isolated": false,
+        "items": [
+         {
+          "head": 26,
+          "isolated": false,
+          "items": [
+           27
+          ],
+          "role": "body"
+         }
+        ],
+        "role": "body"
+       },
+       28
+      ],
+      "role": "body"
+     },
+     29
+    ],
+    "role": "body"
+   },
+   30,
+   2,
+   {
+    "head": 3,
+    "isolated": false,
+    "items": [
+     {
+      "head": 3,
+      "isolated": false,
+      "items": [],
+      "role": "cond"
+     },
+     6,
+     7,
+     8
+    ],
+    "role": "body"
+   },
+   9
+  ],
+  "role": null
+ },
+ "slots": [
+  5,
+  2,
+  4,
+  43,
+  1,
+  6,
+  2,
+  6,
+  7,
+  13,
+  10,
+  12,
+  10,
+  18,
+  15,
+  17,
+  15,
+  19,
+  20,
+  10,
+  24,
+  25,
+  15,
+  10,
+  10,
+  15,
+  32,
+  33,
+  36,
+  37,
+  38,
+  40,
+  36,
+  31,
+  34,
+  35
+ ],
+ "version": 1
+}

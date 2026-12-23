@@ -1,0 +1,140 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {},
+   "kind": "For",
+   "nid": 1,
+   "operands": [
+    2
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 6
+   },
+   "kind": "Literal",
+   "nid": 3,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "op": "lt"
+   },
+   "kind": "BinaryOp",
+   "nid": 4,
+   "operands": [
+    0,
+    1
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 5,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "op": "add"
+   },
+   "kind": "Assign",
+   "nid": 6,
+   "operands": [
+    3,
+    4
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 7,
+   "operands": [
+    5
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 7
+  }
+ ],
+ "origin": "php",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   {
+    "head": 1,
+    "isolated": false,
+    "items": [
+     {
+      "head": 1,
+      "isolated": false,
+      "items": [
+       2
+      ],
+      "role": "init"
+     },
+     {
+      "head": 1,
+      "isolated": false,
+      "items": [],
+      "role": "cond"
+     },
+     {
+      "head": 1,
+      "isolated": false,
+      "items": [
+       6
+      ],
+      "role": "step"
+     },
+     7
+    ],
+    "role": "body"
+   }
+  ],
+  "role": null
+ },
+ "slots": [
+  2,
+  3,
+  4,
+  5,
+  2,
+  6
+ ],
+ "version": 1
+}

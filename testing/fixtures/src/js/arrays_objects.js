@@ -1,0 +1,14 @@
+const k = 'dyn';
+const rest = [1, 2];
+const list = [0, ...rest, 3];
+const holey = [1, , 3];
+const o = {a: 1, 'b-c': 2, 3: 4, k, [k]: 5, m(x) { return x + this.a; }};
+const wide = {...o, z: 1, get g() { return 8; }, set g(v) { this.z = v; }, __proto__: {q: 1}};
+o.a = 10;
+o['b-c'] = 11;
+list[1][2] = 5;
+list[0] += 4;
+o[k]++;
+delete o.a;
+delete list[0];
+print(list, holey, o.m(2), wide.g, o[k], Math.max(...rest));

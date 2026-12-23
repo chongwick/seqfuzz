@@ -1,0 +1,159 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "async": false,
+    "by_ref": false,
+    "generator": false,
+    "name": "f"
+   },
+   "kind": "Func",
+   "nid": 2,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "arrow": true,
+    "async": false,
+    "by_ref": false,
+    "generator": false
+   },
+   "kind": "Closure",
+   "nid": 3,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {},
+   "kind": "Return",
+   "nid": 4,
+   "operands": [
+    0
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 5
+   },
+   "kind": "Literal",
+   "nid": 5,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": true,
+    "name": null
+   },
+   "kind": "Call",
+   "nid": 6,
+   "operands": [
+    1
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {},
+   "kind": "Return",
+   "nid": 7,
+   "operands": [
+    2
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": false,
+    "name": "f"
+   },
+   "kind": "Call",
+   "nid": 8,
+   "operands": [],
+   "origin": "js",
+   "structural": [
+    2
+   ],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 9,
+   "operands": [
+    3
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 9
+  }
+ ],
+ "origin": "js",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   1,
+   {
+    "head": 2,
+    "isolated": false,
+    "items": [
+     {
+      "head": 3,
+      "isolated": false,
+      "items": [
+       4
+      ],
+      "role": "body"
+     },
+     5,
+     7
+    ],
+    "role": "body"
+   },
+   8,
+   9
+  ],
+  "role": null
+ },
+ "slots": [
+  1,
+  3,
+  6,
+  1
+ ],
+ "version": 1
+}

@@ -1,0 +1,97 @@
+ARG BASE_IMAGE=seqfuzz-dev:latest
+ARG JOBS=6
+
+FROM ${BASE_IMAGE} AS php-build
+ARG JOBS
+ARG PHP_VERSION=8.2.37
+ARG PHP_SHA256=aa378de49f461ec66f17e9f6ed6df755452744680fad67275df60e70b40c4263
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libonig-dev pkg-config xz-utils \
+    && mkdir -p /tmp/build \
+    && cd /tmp/build \
+    && curl -fsSL -o php.tar.xz "https://www.php.net/distributions/php-$PHP_VERSION.tar.xz" \
+    && echo "$PHP_SHA256  php.tar.xz" | sha256sum -c - \
+    && tar -xJf php.tar.xz --strip-components=1 \
+    && export ASAN_OPTIONS=detect_leaks=0 \
+    && ./configure \
+        --prefix=/opt/seqfuzz/php \
+        --with-config-file-path=/opt/seqfuzz/php/etc \
+        --enable-debug \
+        --enable-address-sanitizer \
+        --disable-all \
+        --disable-cgi \
+        --disable-phpdbg \
+        --without-pear \
+        --enable-cli \
+        --enable-opcache \
+        --enable-tokenizer \
+        --enable-mbstring \
+        --enable-phar \
+        --enable-ctype \
+        --disable-pcntl \
+        CFLAGS="-fsanitize=address,undefined -fno-sanitize=pointer-overflow,shift-base -fno-omit-frame-pointer -g" \
+        CXXFLAGS="-fsanitize=address,undefined -fno-sanitize=pointer-overflow,shift-base -fno-omit-frame-pointer -g" \
+        LDFLAGS="-fsanitize=address,undefined" \
+    && make -j"$JOBS" \
+    && make install \
+    && mkdir -p /opt/seqfuzz/php/etc \
+    && echo zend_extension=opcache > /opt/seqfuzz/php/etc/php.ini \
+    && rm -rf /opt/seqfuzz/php/include /opt/seqfuzz/php/lib/php/build /opt/seqfuzz/php/php /opt/seqfuzz/php/bin/phar* /opt/seqfuzz/php/bin/php-config /opt/seqfuzz/php/bin/phpize
+
+FROM ${BASE_IMAGE} AS ruby-build
+ARG JOBS
+ARG RUBY_VERSION=3.4.13
+ARG RUBY_SHA256=6474dff9c02ea685fc44877a4807a27366bf109b176dad182108bb8c96d09589
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libffi-dev libgmp-dev libreadline-dev libssl-dev libyaml-dev zlib1g-dev pkg-config xz-utils \
+    && mkdir -p /tmp/build \
+    && cd /tmp/build \
+    && curl -fsSL -o ruby.tar.xz "https://cache.ruby-lang.org/pub/ruby/3.4/ruby-$RUBY_VERSION.tar.xz" \
+    && echo "$RUBY_SHA256  ruby.tar.xz" | sha256sum -c - \
+    && tar -xJf ruby.tar.xz --strip-components=1 \
+    && export ASAN_OPTIONS=detect_leaks=0:use_sigaltstack=0 \
+    && ./configure \
+        --prefix=/opt/seqfuzz/ruby \
+        --disable-install-doc \
+        --disable-yjit \
+        cflags="-fsanitize=address -fno-omit-frame-pointer -g" \
+        optflags=-O1 \
+        LDFLAGS="-fsanitize=address -fno-omit-frame-pointer" \
+    && make -j"$JOBS" \
+    && make install \
+    && rm -rf /opt/seqfuzz/ruby/include /opt/seqfuzz/ruby/share /opt/seqfuzz/ruby/lib/libruby*.a
+
+FROM ${BASE_IMAGE} AS qjs-build
+ARG JOBS
+ARG QUICKJS_REPO=https://github.com/bellard/quickjs
+ARG QUICKJS_COMMIT=6daaa0f12ac4614ffe81376f6f86cc962d4693e7
+RUN git init -q /tmp/build \
+    && cd /tmp/build \
+    && git fetch -q --depth 1 "$QUICKJS_REPO" "$QUICKJS_COMMIT" \
+    && git checkout -q FETCH_HEAD \
+    && cp -r /tmp/build /tmp/build-asan \
+    && mkdir -p /opt/seqfuzz/bin \
+    && make -j"$JOBS" qjs \
+    && install -s -m 755 qjs /opt/seqfuzz/bin/qjs \
+    && cd /tmp/build-asan \
+    && ASAN_OPTIONS=detect_leaks=0 make -j"$JOBS" CONFIG_ASAN=y qjs \
+    && install -m 755 qjs /opt/seqfuzz/bin/qjs-asan
+
+FROM ${BASE_IMAGE}
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libonig5 \
+    && rm -rf /var/lib/apt/lists/*
+COPY --from=php-build /opt/seqfuzz/php /opt/seqfuzz/php
+COPY --from=ruby-build /opt/seqfuzz/ruby /opt/seqfuzz/ruby
+COPY --from=qjs-build /opt/seqfuzz/bin /opt/seqfuzz/bin
+RUN ln -s ../php/bin/php /opt/seqfuzz/bin/php-asan \
+    && ln -s ../ruby/bin/ruby /opt/seqfuzz/bin/ruby-asan \
+    && export ASAN_OPTIONS=detect_leaks=0 \
+    && for name in php-asan ruby-asan qjs-asan; do ldd "/opt/seqfuzz/bin/$name" | grep -q libasan || exit 1; done \
+    && /opt/seqfuzz/bin/php-asan -r 'echo "hello\n";' \
+    && /opt/seqfuzz/bin/ruby-asan -e 'puts "hello"' \
+    && /opt/seqfuzz/bin/qjs-asan -e 'console.log("hello")' \
+    && /opt/seqfuzz/bin/qjs -e 'console.log("hello")'
+ENV SEQFUZZ_PHP=/opt/seqfuzz/bin/php-asan \
+    SEQFUZZ_RUBY=/opt/seqfuzz/bin/ruby-asan \
+    SEQFUZZ_JS=/opt/seqfuzz/bin/qjs-asan

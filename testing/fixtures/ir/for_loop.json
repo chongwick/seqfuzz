@@ -1,0 +1,215 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {},
+   "kind": "For",
+   "nid": 2,
+   "operands": [
+    2
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 3,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 20
+   },
+   "kind": "Literal",
+   "nid": 4,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "op": "lt"
+   },
+   "kind": "BinaryOp",
+   "nid": 5,
+   "operands": [
+    0,
+    1
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "op": "post_inc"
+   },
+   "kind": "UpdateOp",
+   "nid": 6,
+   "operands": [
+    3
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 7,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "op": "mod"
+   },
+   "kind": "BinaryOp",
+   "nid": 8,
+   "operands": [
+    4,
+    5
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {},
+   "kind": "If",
+   "nid": 9,
+   "operands": [
+    6
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {
+    "level": 1
+   },
+   "kind": "Continue",
+   "nid": 10,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {
+    "op": "add"
+   },
+   "kind": "Assign",
+   "nid": 11,
+   "operands": [
+    7,
+    8
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 12,
+   "operands": [
+    9
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 12
+  }
+ ],
+ "origin": "js",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   1,
+   {
+    "head": 2,
+    "isolated": false,
+    "items": [
+     {
+      "head": 2,
+      "isolated": false,
+      "items": [
+       3
+      ],
+      "role": "init"
+     },
+     {
+      "head": 2,
+      "isolated": false,
+      "items": [],
+      "role": "cond"
+     },
+     {
+      "head": 2,
+      "isolated": false,
+      "items": [
+       6
+      ],
+      "role": "step"
+     },
+     {
+      "head": 9,
+      "isolated": false,
+      "items": [
+       10
+      ],
+      "role": "body"
+     },
+     11
+    ],
+    "role": "body"
+   },
+   12
+  ],
+  "role": null
+ },
+ "slots": [
+  3,
+  4,
+  5,
+  3,
+  3,
+  7,
+  8,
+  3,
+  1,
+  11
+ ],
+ "version": 1
+}

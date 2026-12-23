@@ -1,0 +1,171 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "arrow": false,
+    "async": false,
+    "by_ref": false,
+    "generator": false
+   },
+   "kind": "Closure",
+   "nid": 3,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "op": null
+   },
+   "kind": "Assign",
+   "nid": 4,
+   "operands": [
+    0
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 5
+   },
+   "kind": "Literal",
+   "nid": 5,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "op": "add"
+   },
+   "kind": "Assign",
+   "nid": 6,
+   "operands": [
+    1,
+    2
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "op": null
+   },
+   "kind": "Assign",
+   "nid": 7,
+   "operands": [
+    3
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {},
+   "kind": "Return",
+   "nid": 8,
+   "operands": [
+    4
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": true,
+    "name": null
+   },
+   "kind": "Call",
+   "nid": 9,
+   "operands": [
+    5
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 10,
+   "operands": [
+    6,
+    7,
+    8
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 10
+  }
+ ],
+ "origin": "php",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   1,
+   2,
+   {
+    "head": 3,
+    "isolated": false,
+    "items": [
+     4,
+     6,
+     7,
+     8
+    ],
+    "role": "body"
+   },
+   10
+  ],
+  "role": null
+ },
+ "slots": [
+  1,
+  5,
+  4,
+  6,
+  6,
+  3,
+  9,
+  1,
+  2
+ ],
+ "version": 1
+}

@@ -1,0 +1,467 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "str",
+    "value": "k"
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {},
+   "kind": "MapLit",
+   "nid": 3,
+   "operands": [
+    0,
+    1
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {},
+   "kind": "RefAssign",
+   "nid": 4,
+   "operands": [
+    2
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 5,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "k"
+   },
+   "kind": "Literal",
+   "nid": 6,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {
+    "append": false,
+    "op": null
+   },
+   "kind": "IndexStore",
+   "nid": 7,
+   "operands": [
+    3,
+    4,
+    5
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "zz"
+   },
+   "kind": "Literal",
+   "nid": 8,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {},
+   "kind": "Index",
+   "nid": 9,
+   "operands": [
+    6,
+    7
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {},
+   "kind": "ErrorSuppress",
+   "nid": 10,
+   "operands": [
+    8
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 11,
+   "operands": [
+    9
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 11
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "k"
+   },
+   "kind": "Literal",
+   "nid": 12,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 12
+  },
+  {
+   "attrs": {},
+   "kind": "Index",
+   "nid": 13,
+   "operands": [
+    10,
+    11
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 13
+  },
+  {
+   "attrs": {},
+   "kind": "Isset",
+   "nid": 14,
+   "operands": [
+    12
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 14
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 15,
+   "operands": [
+    13
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 15
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 16,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 16
+  },
+  {
+   "attrs": {},
+   "kind": "Isset",
+   "nid": 17,
+   "operands": [
+    14,
+    15,
+    16
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 17
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 18,
+   "operands": [
+    17
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 18
+  },
+  {
+   "attrs": {},
+   "kind": "Empty",
+   "nid": 19,
+   "operands": [
+    18
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 19
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 20,
+   "operands": [
+    19
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 20
+  },
+  {
+   "attrs": {
+    "name": "__FILE__"
+   },
+   "kind": "MagicConst",
+   "nid": 21,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 21
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 22,
+   "operands": [
+    20
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 22
+  },
+  {
+   "attrs": {
+    "name": "_SERVER"
+   },
+   "kind": "Superglobal",
+   "nid": 23,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 23
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 24,
+   "operands": [
+    21
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 24
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "dyn"
+   },
+   "kind": "Literal",
+   "nid": 25,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 25
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 5
+   },
+   "kind": "Literal",
+   "nid": 26,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 26
+  },
+  {
+   "attrs": {},
+   "kind": "VarVar",
+   "nid": 27,
+   "operands": [
+    22,
+    23
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 27
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "dyn"
+   },
+   "kind": "Literal",
+   "nid": 28,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 28
+  },
+  {
+   "attrs": {},
+   "kind": "VarVar",
+   "nid": 29,
+   "operands": [
+    24
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 29
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 30,
+   "operands": [
+    25
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 30
+  },
+  {
+   "attrs": {
+    "is_expr": false,
+    "lang": "php",
+    "names": [],
+    "text": "declare(ticks=1);"
+   },
+   "kind": "Opaque",
+   "nid": 31,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 31
+  },
+  {
+   "attrs": {
+    "is_expr": true,
+    "lang": "php",
+    "names": [
+     "a"
+    ],
+    "text": "$a <=> [1]"
+   },
+   "kind": "Opaque",
+   "nid": 32,
+   "operands": [
+    26
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 32
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 33,
+   "operands": [
+    27
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 33
+  }
+ ],
+ "origin": "php",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   3,
+   4,
+   7,
+   11,
+   15,
+   18,
+   20,
+   22,
+   24,
+   27,
+   30,
+   31,
+   33
+  ],
+  "role": null
+ },
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  3,
+  8,
+  9,
+  10,
+  3,
+  12,
+  13,
+  14,
+  3,
+  4,
+  16,
+  17,
+  3,
+  19,
+  21,
+  23,
+  25,
+  26,
+  28,
+  29,
+  3,
+  32
+ ],
+ "version": 1
+}

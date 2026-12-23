@@ -1,0 +1,238 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "NULL"
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "arrow": true,
+    "async": false,
+    "by_ref": false,
+    "generator": false
+   },
+   "kind": "Closure",
+   "nid": 3,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "by_ref": false,
+    "name": null,
+    "role": "positional",
+    "type": null
+   },
+   "kind": "Param",
+   "nid": 4,
+   "operands": [],
+   "origin": "js",
+   "structural": [
+    3
+   ],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "op": "add"
+   },
+   "kind": "Assign",
+   "nid": 5,
+   "operands": [
+    0,
+    1
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 5
+   },
+   "kind": "Literal",
+   "nid": 6,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {
+    "op": "lt"
+   },
+   "kind": "BinaryOp",
+   "nid": 7,
+   "operands": [
+    2,
+    3
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {},
+   "kind": "If",
+   "nid": 8,
+   "operands": [
+    4
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": true,
+    "name": null
+   },
+   "kind": "Call",
+   "nid": 9,
+   "operands": [
+    5,
+    6
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {},
+   "kind": "Return",
+   "nid": 10,
+   "operands": [
+    7
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 11,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 11
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": true,
+    "name": null
+   },
+   "kind": "Call",
+   "nid": 12,
+   "operands": [
+    8,
+    9
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 12
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 13,
+   "operands": [
+    10
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 13
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 14,
+   "operands": [
+    11
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 14
+  }
+ ],
+ "origin": "js",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   1,
+   2,
+   {
+    "head": 3,
+    "isolated": false,
+    "items": [
+     4,
+     5,
+     {
+      "head": 8,
+      "isolated": false,
+      "items": [
+       9
+      ],
+      "role": "body"
+     },
+     10
+    ],
+    "role": "body"
+   },
+   13,
+   14
+  ],
+  "role": null
+ },
+ "slots": [
+  4,
+  1,
+  5,
+  6,
+  7,
+  2,
+  4,
+  5,
+  3,
+  11,
+  12,
+  1
+ ],
+ "version": 1
+}

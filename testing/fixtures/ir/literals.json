@@ -1,0 +1,342 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": -7
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 9223372036854775807
+   },
+   "kind": "Literal",
+   "nid": 3,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "type": "float",
+    "value": 1.5
+   },
+   "kind": "Literal",
+   "nid": 4,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "NEG_ZERO"
+   },
+   "kind": "Literal",
+   "nid": 5,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "INF"
+   },
+   "kind": "Literal",
+   "nid": 6,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "NAN"
+   },
+   "kind": "Literal",
+   "nid": 7,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "text\n\"q\" $x #{y}"
+   },
+   "kind": "Literal",
+   "nid": 8,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "caf\u00e9 \u2603"
+   },
+   "kind": "Literal",
+   "nid": 9,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {
+    "type": "bytes",
+    "value": "\u0000\u00ff"
+   },
+   "kind": "Literal",
+   "nid": 10,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "TRUE"
+   },
+   "kind": "Literal",
+   "nid": 11,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 11
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "FALSE"
+   },
+   "kind": "Literal",
+   "nid": 12,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 12
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "NULL"
+   },
+   "kind": "Literal",
+   "nid": 13,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 13
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 14,
+   "operands": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 14
+  },
+  {
+   "attrs": {
+    "type": "bigint",
+    "value": 1208925819614629174706176
+   },
+   "kind": "Literal",
+   "nid": 15,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 15
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 16,
+   "operands": [
+    13
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 16
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "INT_MAX"
+   },
+   "kind": "Literal",
+   "nid": 17,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 17
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "INT_MIN"
+   },
+   "kind": "Literal",
+   "nid": 18,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 18
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "FLOAT_MAX"
+   },
+   "kind": "Literal",
+   "nid": 19,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 19
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "FLOAT_EPSILON"
+   },
+   "kind": "Literal",
+   "nid": 20,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 20
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "NEG_INF"
+   },
+   "kind": "Literal",
+   "nid": 21,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 21
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "EMPTY_STR"
+   },
+   "kind": "Literal",
+   "nid": 22,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 22
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "HUGE_STR"
+   },
+   "kind": "Literal",
+   "nid": 23,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 23
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "EMPTY_ARRAY"
+   },
+   "kind": "Literal",
+   "nid": 24,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 24
+  }
+ ],
+ "origin": "js",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   14,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "role": null
+ },
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  15
+ ],
+ "version": 1
+}

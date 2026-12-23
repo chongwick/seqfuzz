@@ -1,0 +1,351 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {},
+   "kind": "While",
+   "nid": 3,
+   "operands": [
+    2
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 3
+   },
+   "kind": "Literal",
+   "nid": 4,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "op": "lt"
+   },
+   "kind": "BinaryOp",
+   "nid": 5,
+   "operands": [
+    0,
+    1
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {},
+   "kind": "Try",
+   "nid": 6,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {
+    "op": "pre_inc"
+   },
+   "kind": "UpdateOp",
+   "nid": 7,
+   "operands": [
+    3
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 3
+   },
+   "kind": "Literal",
+   "nid": 8,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "op": "lt"
+   },
+   "kind": "BinaryOp",
+   "nid": 9,
+   "operands": [
+    4,
+    5
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {},
+   "kind": "If",
+   "nid": 10,
+   "operands": [
+    6
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "again"
+   },
+   "kind": "Literal",
+   "nid": 11,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 11
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "cls": "StandardError",
+    "dynamic": false
+   },
+   "kind": "New",
+   "nid": 12,
+   "operands": [
+    7
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 12
+  },
+  {
+   "attrs": {},
+   "kind": "Throw",
+   "nid": 13,
+   "operands": [
+    8
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 13
+  },
+  {
+   "attrs": {
+    "types": [
+     "StandardError"
+    ]
+   },
+   "kind": "Catch",
+   "nid": 14,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [
+    6
+   ],
+   "var": 14
+  },
+  {
+   "attrs": {
+    "by_ref": false,
+    "name": null,
+    "role": "exception",
+    "type": null
+   },
+   "kind": "Param",
+   "nid": 15,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [
+    14
+   ],
+   "var": 15
+  },
+  {
+   "attrs": {},
+   "kind": "Retry",
+   "nid": 16,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 16
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 4
+   },
+   "kind": "Literal",
+   "nid": 17,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 17
+  },
+  {
+   "attrs": {
+    "op": "eq"
+   },
+   "kind": "BinaryOp",
+   "nid": 18,
+   "operands": [
+    9,
+    10
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 18
+  },
+  {
+   "attrs": {},
+   "kind": "If",
+   "nid": 19,
+   "operands": [
+    11
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 19
+  },
+  {
+   "attrs": {},
+   "kind": "Redo",
+   "nid": 20,
+   "operands": [],
+   "origin": "ruby",
+   "structural": [],
+   "var": 20
+  },
+  {
+   "attrs": {
+    "op": "post_inc"
+   },
+   "kind": "UpdateOp",
+   "nid": 21,
+   "operands": [
+    12
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 21
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 22,
+   "operands": [
+    13
+   ],
+   "origin": "ruby",
+   "structural": [],
+   "var": 22
+  }
+ ],
+ "origin": "ruby",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   1,
+   2,
+   {
+    "head": 3,
+    "isolated": false,
+    "items": [
+     {
+      "head": 3,
+      "isolated": false,
+      "items": [],
+      "role": "cond"
+     },
+     {
+      "head": 6,
+      "isolated": false,
+      "items": [
+       7,
+       {
+        "head": 10,
+        "isolated": false,
+        "items": [
+         13
+        ],
+        "role": "body"
+       }
+      ],
+      "role": "body"
+     },
+     {
+      "head": 14,
+      "isolated": false,
+      "items": [
+       15,
+       16
+      ],
+      "role": "body"
+     },
+     {
+      "head": 19,
+      "isolated": false,
+      "items": [
+       20
+      ],
+      "role": "body"
+     },
+     21
+    ],
+    "role": "body"
+   },
+   22
+  ],
+  "role": null
+ },
+ "slots": [
+  2,
+  4,
+  5,
+  1,
+  1,
+  8,
+  9,
+  11,
+  12,
+  1,
+  17,
+  18,
+  2,
+  1
+ ],
+ "version": 1
+}

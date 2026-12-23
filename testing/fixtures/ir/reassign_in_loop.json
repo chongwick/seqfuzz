@@ -1,0 +1,159 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {},
+   "kind": "While",
+   "nid": 3,
+   "operands": [
+    2
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 10
+   },
+   "kind": "Literal",
+   "nid": 4,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "op": "lt"
+   },
+   "kind": "BinaryOp",
+   "nid": 5,
+   "operands": [
+    0,
+    1
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "op": "add"
+   },
+   "kind": "Assign",
+   "nid": 6,
+   "operands": [
+    3,
+    4
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "op": null
+   },
+   "kind": "Assign",
+   "nid": 7,
+   "operands": [
+    5
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "op": "post_inc"
+   },
+   "kind": "UpdateOp",
+   "nid": 8,
+   "operands": [
+    6
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 9,
+   "operands": [
+    7,
+    8
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 9
+  }
+ ],
+ "origin": "js",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   1,
+   2,
+   {
+    "head": 3,
+    "isolated": false,
+    "items": [
+     {
+      "head": 3,
+      "isolated": false,
+      "items": [],
+      "role": "cond"
+     },
+     6,
+     7,
+     8
+    ],
+    "role": "body"
+   },
+   9
+  ],
+  "role": null
+ },
+ "slots": [
+  2,
+  4,
+  5,
+  2,
+  1,
+  6,
+  2,
+  6,
+  7
+ ],
+ "version": 1
+}

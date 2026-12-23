@@ -1,0 +1,330 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {},
+   "kind": "ArrayLit",
+   "nid": 1,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {},
+   "kind": "While",
+   "nid": 3,
+   "operands": [
+    2
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 9
+   },
+   "kind": "Literal",
+   "nid": 4,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "op": "lt"
+   },
+   "kind": "BinaryOp",
+   "nid": 5,
+   "operands": [
+    0,
+    1
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "op": "pre_inc"
+   },
+   "kind": "UpdateOp",
+   "nid": 6,
+   "operands": [
+    3
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {},
+   "kind": "Try",
+   "nid": 7,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 3
+   },
+   "kind": "Literal",
+   "nid": 8,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "op": "mod"
+   },
+   "kind": "BinaryOp",
+   "nid": 9,
+   "operands": [
+    4,
+    5
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {},
+   "kind": "Switch",
+   "nid": 10,
+   "operands": [
+    6
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 11,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 11
+  },
+  {
+   "attrs": {},
+   "kind": "Case",
+   "nid": 12,
+   "operands": [
+    7
+   ],
+   "origin": "php",
+   "structural": [
+    10
+   ],
+   "var": 12
+  },
+  {
+   "attrs": {
+    "level": 2
+   },
+   "kind": "Continue",
+   "nid": 13,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 13
+  },
+  {
+   "attrs": {},
+   "kind": "Default",
+   "nid": 14,
+   "operands": [],
+   "origin": "php",
+   "structural": [
+    10
+   ],
+   "var": 14
+  },
+  {
+   "attrs": {
+    "append": true,
+    "op": null
+   },
+   "kind": "IndexStore",
+   "nid": 15,
+   "operands": [
+    8,
+    9
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 15
+  },
+  {
+   "attrs": {
+    "types": []
+   },
+   "kind": "Catch",
+   "nid": 16,
+   "operands": [],
+   "origin": "php",
+   "structural": [
+    7
+   ],
+   "var": 16
+  },
+  {
+   "attrs": {
+    "by_ref": false,
+    "name": null,
+    "role": "exception",
+    "type": null
+   },
+   "kind": "Param",
+   "nid": 17,
+   "operands": [],
+   "origin": "php",
+   "structural": [
+    16
+   ],
+   "var": 17
+  },
+  {
+   "attrs": {
+    "level": 1
+   },
+   "kind": "Break",
+   "nid": 18,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 18
+  },
+  {
+   "attrs": {
+    "op": "post_inc"
+   },
+   "kind": "UpdateOp",
+   "nid": 19,
+   "operands": [
+    10
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 19
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 20,
+   "operands": [
+    11
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 20
+  }
+ ],
+ "origin": "php",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   1,
+   2,
+   {
+    "head": 3,
+    "isolated": false,
+    "items": [
+     {
+      "head": 3,
+      "isolated": false,
+      "items": [],
+      "role": "cond"
+     },
+     6,
+     {
+      "head": 7,
+      "isolated": false,
+      "items": [
+       {
+        "head": 10,
+        "isolated": false,
+        "items": [
+         {
+          "head": 12,
+          "isolated": false,
+          "items": [
+           13
+          ],
+          "role": "body"
+         },
+         {
+          "head": 14,
+          "isolated": false,
+          "items": [
+           15
+          ],
+          "role": "body"
+         }
+        ],
+        "role": "body"
+       }
+      ],
+      "role": "body"
+     },
+     {
+      "head": 16,
+      "isolated": false,
+      "items": [
+       17,
+       18
+      ],
+      "role": "body"
+     },
+     19
+    ],
+    "role": "body"
+   },
+   20
+  ],
+  "role": null
+ },
+ "slots": [
+  2,
+  4,
+  5,
+  2,
+  2,
+  8,
+  9,
+  11,
+  1,
+  2,
+  2,
+  1
+ ],
+ "version": 1
+}

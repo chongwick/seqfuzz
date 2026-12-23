@@ -1,0 +1,189 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 2
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 3
+   },
+   "kind": "Literal",
+   "nid": 3,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 4
+   },
+   "kind": "Literal",
+   "nid": 4,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {},
+   "kind": "ArrayLit",
+   "nid": 5,
+   "operands": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "NULL"
+   },
+   "kind": "Literal",
+   "nid": 6,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "NULL"
+   },
+   "kind": "Literal",
+   "nid": 7,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "NULL"
+   },
+   "kind": "Literal",
+   "nid": 8,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "keys": [
+     0,
+     1
+    ],
+    "rest": true
+   },
+   "kind": "Destructure",
+   "nid": 9,
+   "operands": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 9
+  },
+  {
+   "attrs": {
+    "keys": [
+     0,
+     1
+    ],
+    "rest": false
+   },
+   "kind": "Destructure",
+   "nid": 10,
+   "operands": [
+    8,
+    9,
+    10
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 11,
+   "operands": [
+    11,
+    12,
+    13
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 11
+  }
+ ],
+ "origin": "js",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "role": null
+ },
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  5,
+  7,
+  6,
+  6,
+  7,
+  8
+ ],
+ "version": 1
+}

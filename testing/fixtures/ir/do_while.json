@@ -1,0 +1,126 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "type": "int",
+    "value": 5
+   },
+   "kind": "Literal",
+   "nid": 1,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {},
+   "kind": "DoWhile",
+   "nid": 2,
+   "operands": [
+    4
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 3,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "op": "sub"
+   },
+   "kind": "Assign",
+   "nid": 4,
+   "operands": [
+    0,
+    1
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 0
+   },
+   "kind": "Literal",
+   "nid": 5,
+   "operands": [],
+   "origin": "js",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "op": "gt"
+   },
+   "kind": "BinaryOp",
+   "nid": 6,
+   "operands": [
+    2,
+    3
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 7,
+   "operands": [
+    5
+   ],
+   "origin": "js",
+   "structural": [],
+   "var": 7
+  }
+ ],
+ "origin": "js",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   1,
+   {
+    "head": 2,
+    "isolated": false,
+    "items": [
+     4,
+     {
+      "head": 2,
+      "isolated": false,
+      "items": [],
+      "role": "cond"
+     }
+    ],
+    "role": "body"
+   },
+   7
+  ],
+  "role": null
+ },
+ "slots": [
+  3,
+  1,
+  4,
+  5,
+  6,
+  4
+ ],
+ "version": 1
+}

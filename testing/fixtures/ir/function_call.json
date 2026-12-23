@@ -1,0 +1,345 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {
+    "async": false,
+    "by_ref": false,
+    "generator": false,
+    "name": "fact"
+   },
+   "kind": "Func",
+   "nid": 1,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 5
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "by_ref": false,
+    "name": null,
+    "role": "positional",
+    "type": null
+   },
+   "kind": "Param",
+   "nid": 3,
+   "operands": [
+    0
+   ],
+   "origin": "php",
+   "structural": [
+    1
+   ],
+   "var": 3
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 4,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "op": "le"
+   },
+   "kind": "BinaryOp",
+   "nid": 5,
+   "operands": [
+    1,
+    2
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "type": "special",
+    "value": "NULL"
+   },
+   "kind": "Literal",
+   "nid": 6,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {},
+   "kind": "If",
+   "nid": 7,
+   "operands": [
+    3
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 8,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {},
+   "kind": "Else",
+   "nid": 9,
+   "operands": [],
+   "origin": "php",
+   "structural": [
+    7
+   ],
+   "var": 9
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 1
+   },
+   "kind": "Literal",
+   "nid": 10,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 10
+  },
+  {
+   "attrs": {
+    "op": "sub"
+   },
+   "kind": "BinaryOp",
+   "nid": 11,
+   "operands": [
+    4,
+    5
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 11
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": false,
+    "name": "fact"
+   },
+   "kind": "Call",
+   "nid": 12,
+   "operands": [
+    6
+   ],
+   "origin": "php",
+   "structural": [
+    1
+   ],
+   "var": 12
+  },
+  {
+   "attrs": {
+    "op": "mul"
+   },
+   "kind": "BinaryOp",
+   "nid": 13,
+   "operands": [
+    7,
+    8
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 6
+  },
+  {
+   "attrs": {},
+   "kind": "Return",
+   "nid": 14,
+   "operands": [
+    9
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 14
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 6
+   },
+   "kind": "Literal",
+   "nid": 15,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 15
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": false,
+    "name": "fact"
+   },
+   "kind": "Call",
+   "nid": 16,
+   "operands": [
+    10
+   ],
+   "origin": "php",
+   "structural": [
+    1
+   ],
+   "var": 16
+  },
+  {
+   "attrs": {
+    "type": "int",
+    "value": 720
+   },
+   "kind": "Literal",
+   "nid": 17,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 17
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": false,
+    "name": "__assert"
+   },
+   "kind": "Call",
+   "nid": 18,
+   "operands": [
+    11,
+    12
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 18
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "builtin"
+   },
+   "kind": "Literal",
+   "nid": 19,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 19
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "dynamic": false,
+    "name": "strlen"
+   },
+   "kind": "Call",
+   "nid": 20,
+   "operands": [
+    13
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 20
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 21,
+   "operands": [
+    14
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 21
+  }
+ ],
+ "origin": "php",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   {
+    "head": 1,
+    "isolated": true,
+    "items": [
+     3,
+     6,
+     {
+      "head": 7,
+      "isolated": false,
+      "items": [
+       8
+      ],
+      "role": "body"
+     },
+     {
+      "head": 9,
+      "isolated": false,
+      "items": [
+       13
+      ],
+      "role": "body"
+     },
+     14
+    ],
+    "role": "body"
+   },
+   16,
+   18,
+   21
+  ],
+  "role": null
+ },
+ "slots": [
+  2,
+  3,
+  4,
+  5,
+  3,
+  10,
+  11,
+  3,
+  12,
+  13,
+  15,
+  16,
+  17,
+  19,
+  20
+ ],
+ "version": 1
+}

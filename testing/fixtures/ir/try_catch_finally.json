@@ -1,0 +1,243 @@
+{
+ "library": [],
+ "nodes": [
+  {
+   "attrs": {},
+   "kind": "Try",
+   "nid": 1,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 1
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "boom"
+   },
+   "kind": "Literal",
+   "nid": 2,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 2
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "cls": "Exception",
+    "dynamic": false
+   },
+   "kind": "New",
+   "nid": 3,
+   "operands": [
+    0
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 3
+  },
+  {
+   "attrs": {},
+   "kind": "Throw",
+   "nid": 4,
+   "operands": [
+    1
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 4
+  },
+  {
+   "attrs": {
+    "types": [
+     "Exception"
+    ]
+   },
+   "kind": "Catch",
+   "nid": 5,
+   "operands": [],
+   "origin": "php",
+   "structural": [
+    1
+   ],
+   "var": 5
+  },
+  {
+   "attrs": {
+    "by_ref": false,
+    "name": null,
+    "role": "exception",
+    "type": null
+   },
+   "kind": "Param",
+   "nid": 6,
+   "operands": [],
+   "origin": "php",
+   "structural": [
+    5
+   ],
+   "var": 6
+  },
+  {
+   "attrs": {
+    "arg_names": [],
+    "block": false,
+    "name": "getMessage",
+    "safe": false
+   },
+   "kind": "MethodCall",
+   "nid": 7,
+   "operands": [
+    2
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 7
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 8,
+   "operands": [
+    3
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 8
+  },
+  {
+   "attrs": {
+    "types": [
+     "TypeError",
+     "ValueError"
+    ]
+   },
+   "kind": "Catch",
+   "nid": 9,
+   "operands": [],
+   "origin": "php",
+   "structural": [
+    1
+   ],
+   "var": 9
+  },
+  {
+   "attrs": {
+    "by_ref": false,
+    "name": null,
+    "role": "exception",
+    "type": null
+   },
+   "kind": "Param",
+   "nid": 10,
+   "operands": [],
+   "origin": "php",
+   "structural": [
+    9
+   ],
+   "var": 6
+  },
+  {
+   "attrs": {},
+   "kind": "Throw",
+   "nid": 11,
+   "operands": [
+    4
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 11
+  },
+  {
+   "attrs": {},
+   "kind": "Finally",
+   "nid": 12,
+   "operands": [],
+   "origin": "php",
+   "structural": [
+    1
+   ],
+   "var": 12
+  },
+  {
+   "attrs": {
+    "type": "str",
+    "value": "done"
+   },
+   "kind": "Literal",
+   "nid": 13,
+   "operands": [],
+   "origin": "php",
+   "structural": [],
+   "var": 13
+  },
+  {
+   "attrs": {
+    "newline": true
+   },
+   "kind": "Print",
+   "nid": 14,
+   "operands": [
+    5
+   ],
+   "origin": "php",
+   "structural": [],
+   "var": 14
+  }
+ ],
+ "origin": "php",
+ "root": {
+  "head": null,
+  "isolated": false,
+  "items": [
+   {
+    "head": 1,
+    "isolated": false,
+    "items": [
+     4
+    ],
+    "role": "body"
+   },
+   {
+    "head": 5,
+    "isolated": false,
+    "items": [
+     6,
+     8
+    ],
+    "role": "body"
+   },
+   {
+    "head": 9,
+    "isolated": false,
+    "items": [
+     10,
+     11
+    ],
+    "role": "body"
+   },
+   {
+    "head": 12,
+    "isolated": false,
+    "items": [
+     14
+    ],
+    "role": "body"
+   }
+  ],
+  "role": null
+ },
+ "slots": [
+  2,
+  3,
+  6,
+  7,
+  10,
+  13
+ ],
+ "version": 1
+}

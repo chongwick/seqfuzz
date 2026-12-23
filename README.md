@@ -1,73 +1,74 @@
 # SeqFuzz
 
-**A Blackbox IR-based PHP Fuzzer**
+**A blackbox, IR-based fuzzer for scripting-language interpreters.**
 
-SeqFuzz is a blackbox fuzzer specifically designed for the **PHP interpreter**.  
-It discovers bugs by performing mutations on a custom intermediate representation called **SeqIR**, rather than mutating raw PHP source code.
+SeqFuzz discovers interpreter bugs by mutating a shared intermediate
+representation, **SeqIR**, rather than raw source code. Programs from
+**PHP**, **JavaScript** and **Ruby** are translated into one SeqIR, mutated
+together (including across languages), and lifted back out to any of the
+three languages to stress the corresponding interpreter.
 
-## What is SeqFuzz?
+The design is documented in `seqir_and_seqfuzz_design_summary.md` and
+`universal_seqir_cross_language_interpreter_fuzzing.md`. The SeqIR data
+model and the contract every module builds on is `nodes/README.md`.
 
-SeqFuzz fuzzes the PHP interpreter by:
+## SeqIR
 
-- Maintaining a corpus of programs represented in **SeqIR**
-- Applying structured mutations to SeqIR sequences
-- Converting mutated SeqIR back to valid PHP source code
-- Executing the generated PHP code in the target interpreter
-- Observing for crashes, assertion failures, memory errors, or other anomalous behavior
+SeqIR models a program as partially-ordered, hierarchical sequences of
+dependency-annotated **control** and **data** nodes. Nodes are pure data:
+they carry no source text and do not print themselves. A **Core + Dialect**
+split keeps nodes language-neutral where possible; dialect nodes are tagged
+with their origin language and, when lifted to a foreign language, either
+degrade to core nodes or are substituted from that language's own material.
 
-## What is SeqIR?
+## Layout
 
-**SeqIR** (Sequence IR) is a custom **sequence-based intermediate representation** created specifically for fuzzing PHP.
+The codebase is organised into five directories:
 
-### How SeqIR is generated
+- `nodes/` — the SeqIR node definitions, program model, operator tables,
+  registry and validator. `nodes/README.md` is the contract.
+- `translation/` — per-language front-ends (source → SeqIR) and the parser
+  helpers they drive (`PHP-Parser`, `acorn`, `Prism`).
+- `mutation/` — the mutation engine: data-flow and control-flow splicing,
+  operator/operand/condition/body mutation, loop guards.
+- `lifting/` — per-language back-ends (SeqIR → source), the cross-language
+  degradation resolver and the builtin-name map.
+- `testing/` — seed collectors, corpus builder, runners and crash triage,
+  the Stage 3 pilot, the Stage 4 campaign driver, the Docker images and the
+  test suite.
 
-SeqIR is produced by:
+## Running
 
-1. Parsing PHP source code into an **Abstract Syntax Tree (AST)**
-2. Performing a **post-order traversal** of the AST
-3. Translating each AST node into one or more **SeqIR nodes**
-4. Arranging nodes into hierarchical sequences.
+Everything runs inside Docker. The wrapper mounts the repository and selects
+the toolchain image.
 
-### Node Types
+```
+# Build the development image (Python, Node, Ruby, PHP, Composer)
+testing/docker/run.sh --build
 
-SeqIR consists of exactly two kinds of nodes:
+# Run the test suite
+testing/docker/run.sh python3 -m pytest testing/tests -q
 
-- **Control nodes**  
-  Represent flow-altering constructs (conditionals, loops, function calls, etc.)
+# Stage 1: collect seed corpora
+testing/docker/run.sh python3 -m testing.suites.php
+testing/docker/run.sh python3 -m testing.suites.js
+testing/docker/run.sh python3 -m testing.suites.ruby
 
-- **Data nodes**  
-  Represent value-producing or value-modifying operations (literals, variables, arithmetic, array operations, etc.)
+# Stage 2: translate every seed to SeqIR
+testing/docker/run.sh python3 -m testing.build_corpus
 
-Nodes are annotated with their data/structural dependencies, enabling semantically safe splicing and forming an internal def-use chain. 
+# Stage 3: pilot (all three languages mutating and lifting together)
+SEQFUZZ_READONLY=1 testing/docker/run.sh python3 -m testing.pilot
 
-### Hierarchical Sequences
+# Build the sanitizer fuzz image (AddressSanitizer PHP, Ruby, QuickJS)
+testing/docker/build-fuzz.sh
 
-Nodes are arranged into hierarchical sequences where each sequence represents a scoping level. Sequences have the following characteristics:
+# Stage 4: a fuzzing campaign against the sanitizer interpreters
+SEQFUZZ_IMAGE=seqfuzz-fuzz:latest SEQFUZZ_READONLY=1 \
+  testing/docker/run.sh python3 -m testing.fuzz \
+  --targets php,js,ruby --arms pooled,native --duration 3600
+```
 
-1. Each sequence (except the primary sequence) begins with a control node, indicating its execution condition. 
-2. Nodes in every sequence are visible to children sequences. 
-3. Sequences are partially ordered with the only constraint being a starting control node (except the primary sequence)
-
-### How SeqIR is mutated
-
-The sequential structure and node annotations enable maximum flexibility with mutation operators on SeqIR. Node values can be altered, subsequences can be spliced, and nodes can be spliced. This enables fine- and coarse- grained mutations.
-
-### How SeqIR is lifted to PHP
-
-SeqIR nodes are visited sequentially. Nodes dependencies are recursively printed to prevent undefined references.
-
-## Requirements
-
-- PHP 7.4+
-- A build of PHP compiled with debug symbols / sanitizers recommended for best bug detection
-
-## Installation
-# Prepare the starting corpus
-python prepare.py
-
-# Convert the starting corpus into SeqIR
-python preload.py
-
-# Run fuzzer
-python fuzzer.py
-
+Generated data (seed corpora, the SeqIR corpus, campaign output) lives under
+`testing/data/`, which is not tracked. See `testing/docker/README.md` for the
+image layout and the read-only mount mode used by long campaigns.
